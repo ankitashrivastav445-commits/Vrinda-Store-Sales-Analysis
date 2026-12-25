@@ -24,3 +24,6 @@ I created this Excel dashboard to analyse Vrinda Store's sales performance for 2
 
 ## Dashboard
 Download the Excel file from this repository and open it in Microsoft Excel. Use the slicers to explore the data.
+## Dashboard Preview
+
+![Vrinda Store Dashboard](image1.png.png)
